@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# La Correspondencia de Santa 🎅🎄
 
-## Getting Started
+Aplicación web interactiva desarrollada con **Next.js 16**, **TypeScript**, **Tailwind CSS** y **Google GenAI (Gemini)**, conectada a **Google Cloud Firestore** y desplegada en **Google Cloud Run**.
 
-First, run the development server:
+Permite a los niños y entusiastas de la Navidad enviar su carta al Polo Norte, recibir una postal navideña personalizada generada por Inteligencia Artificial con el tono entrañable de Santa Claus, explorar las cartas recientes del buzón y **escuchar la respuesta con la voz oficial de Santa** mediante la API de síntesis de voz del navegador (*SpeechSynthesis*).
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Características Principales
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Buzón Exprés del Polo Norte:** Formulario interactivo con sugerencias rápidas de cartas navideñas.
+- **Generador de Postales con IA:** Integración con Google GenAI para redactar respuestas mágicas y personalizadas desde el Polo Norte.
+- **Audio de la Voz de Santa:** Reproductor de voz integrado que ajusta el tono y la entonación para simular la voz bonachona de Santa Claus.
+- **Historial de Cartas Recientes:** Consulta en tiempo real de las postales enviadas al buzón guardadas en Google Cloud Firestore.
+- **Estética Navideña Tradicional:** Diseño visual rústico y acogedor con bordes festivos, estampillas y paleta cálida.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠️ Tecnologías Utilizadas
 
-To learn more about Next.js, take a look at the following resources:
+- **Frontend & Framework:** Next.js (App Router), React, TypeScript, Tailwind CSS.
+- **Inteligencia Artificial:** `@google/genai` (SDK oficial de Gemini).
+- **Base de Datos:** Google Cloud Firestore.
+- **Despliegue & Contenedores:** Docker (standalone) y Google Cloud Run.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🚀 Despliegue en Local
 
-## Deploy on Vercel
+1. Instala las dependencias:
+   ```bash
+   npm install
+   ```
+2. Configura tus credenciales de Gemini y Firebase en un archivo `.env.local`:
+   ```env
+   GEMINI_API_KEY=tu_api_key
+   FIREBASE_PROJECT_ID=tu_proyecto
+   # ...
+   ```
+3. Inicia el servidor de desarrollo:
+   ```bash
+   npm run dev
+   ```
+4. Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
